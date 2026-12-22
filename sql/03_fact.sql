@@ -12,7 +12,8 @@ BEGIN
     ) THEN
         RAISE EXCEPTION 'Ditemukan request_id dengan isi berbeda; periksa data cleaning';
     END IF;
-END $$;
+END;
+$$;
 
 CREATE TABLE fact_service_request (
     request_id TEXT PRIMARY KEY,

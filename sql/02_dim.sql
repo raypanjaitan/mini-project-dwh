@@ -39,7 +39,8 @@ BEGIN
     ) THEN
         RAISE EXCEPTION 'Periode SCD dim_unit tumpang tindih';
     END IF;
-END $$;
+END;
+$$;
 
 CREATE UNIQUE INDEX dim_unit_one_current ON dim_unit (unit_code) WHERE is_current;
 
