@@ -1,0 +1,7 @@
+unit_code,unit_name,parent_unit,valid_from,valid_to
+U01,Biro Umum,Sekretariat Kementerian,2024-01-01,9999-12-31
+U02,Biro Hukum,Sekretariat Kementerian,2024-01-01,9999-12-31
+U03,Biro Kepegawaian,Sekretariat Kementerian,2024-01-01,9999-12-31
+U04,Biro Keuangan,Sekretariat Kementerian,2024-01-01,9999-12-31
+U05,Pusat Data dan Informasi,Sekretariat Kementerian,2024-01-01,2024-06-30
+U05,Pusat Data dan Teknologi Informasi,Sekretariat Kementerian,2024-07-01,9999-12-31
